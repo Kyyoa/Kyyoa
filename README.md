@@ -15,7 +15,7 @@
 - 👋 Hey, I'm **kyyoa**
 - 💻 I build websites, web apps & AI tools
 - 🌱 Learning something new every day
-- 🎮 Loves: anime, music, code
+- 🐱 Loves: cats, music, code
 - 📍 Indonesia
 
 <br>
