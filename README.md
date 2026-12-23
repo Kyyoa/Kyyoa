@@ -39,6 +39,8 @@
 <img src="https://raw.githubusercontent.com/Kyyoa/Kyyoa/output/github-contribution-grid-snake-dark.svg" alt="snake"/>
 </div>
 
+<br>
+
 <h3 align="center">💜 ~ 𝓣𝓱𝓪𝓷𝓴𝓼 𝓯𝓸𝓻 𝓻𝓮𝓪𝓭𝓲𝓷𝓰! ~ 💜 ✨✨</h3>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7E37F9,50:4a2c6d,100:1a1b2e&height=100&section=footer" width="100%"/>
