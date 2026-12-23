@@ -2,8 +2,6 @@
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&pause=1000&color=00C896&center=true&vCenter=true&width=640&lines=Ohh%2C+hey+there!!;I'm+Rizky+Yovi+Attalla+%F0%9F%91%8B;Web+Developer+%7C+Cloud+%7C+AI+Automation;Building+cool+stuff+one+step+at+a+time)](https://git.io/typing-svg)
 
-**XII PPLG @ SMK Negeri 2 Magelang · PKL @ PT. Reka Solusi Teknologi · Google Cloud Arcade Champion 🏆**
-
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rizky-yovi-attalla-49103a410/)
 [![Instagram](https://img.shields.io/badge/Instagram-%40spikereo8-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/spikereo8/)
 [![Followers](https://img.shields.io/github/followers/Kyyoa?style=for-the-badge&color=00C896&label=Followers)](https://github.com/Kyyoa?tab=followers)
