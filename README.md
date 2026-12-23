@@ -11,14 +11,7 @@
 </div>
 
 ## 🚀 About Me
-
-Hey, I'm **Yovi** 👋 — a web developer from Magelang, Indonesia. I build websites, web apps, and AI-powered tools, and I share my progress here as I keep learning something new every day.
-
-- 💼 Currently on internship (PKL) at **PT. Reka Solusi Teknologi**, building the **Dunia Website** platform
-- ☁️ **Google Cloud Arcade Champion** — 111 badges, AI agent deployed to Cloud Run
-- 🌍 **IGI Student Ambassador** (ISA0010)
-- 🤖 Into AI automation, LLM gateways, and motion graphics with code
-- 🌱 Always exploring: Rust, cloud architecture, and whatever ships next
+Hey, I'm yovi 👋. I enjoy exploring new technologies, building interesting projects, and learning something new every day. This GitHub is where I share my progress, experiments, and ideas as I continue growing. Feel free to connect with me on [LinkedIn](https://www.linkedin.com/in/rizky-yovi-attalla-49103a410/).
 
 ## 🛠️ Tech Stack
 
