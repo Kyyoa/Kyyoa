@@ -26,17 +26,6 @@ Hey, I'm yovi 👋. I enjoy exploring new technologies, building interesting pro
 ![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 
-## ⭐ Featured Projects
-
-| Project | What it is |
-|---|---|
-| [**9router-kyyoa**](https://github.com/Kyyoa/9router-kyyoa) | One gateway, any model — OpenAI/Claude/Gemini-compatible LLM router |
-| [**warungonline**](https://github.com/Kyyoa/warungonline) | Next.js storefront with payments, shipping & Supabase backend |
-| [**01-kinetix**](https://github.com/Kyyoa/01-kinetix) | SaaS portfolio showcase — Vite + React + Tailwind |
-| [**ai-proyeka**](https://github.com/Kyyoa/ai-proyeka) | AI project built with PHP |
-| [**kyyoa-destroy**](https://github.com/Kyyoa/kyyoa-destroy) | JavaScript experiment |
-| [**gunturgeni.com**](https://github.com/Kyyoa/gunturgeni.com) | Fitness website |
-
 ## 📊 GitHub Stats
 
 <div align="center">
