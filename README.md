@@ -8,7 +8,7 @@
 
 <br>
 
-<img align="right" width="180" src="https://raw.githubusercontent.com/innng/innng/master/assets/kyubey.gif" alt="kyubey"/>
+<img align="right" width="180" src="./assets/kyubey.gif" alt="kyubey"/>
 
 ### 🦊 ~ 𝓐𝓫𝓸𝓾𝓽 𝓶𝓮 ~
 
